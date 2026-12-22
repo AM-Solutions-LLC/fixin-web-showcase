@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="888" height="412" viewBox="0 0 888 412" role="img" aria-label="Architecture diagram. Clients: fixin Web, a React app in the browser that runs no diagnosis itself; the assistant's tools, which run in the page with Undo and ask-before-delete; and the fixin apps for iPhone, Android and Windows, which diagnose on the device. All three talk to fixin's server, where the fixin API (Express and TypeScript, shared by every fixin app) sends web photos to a photo-diagnosis worker that runs the apps' engines, whose result leads to a repair guide in three reading levels. The API keeps accounts, projects, worksheets, vehicles and chats in PostgreSQL, keeps phone backups, OBD-II recordings and manuals in file storage, and calls a hosted language model for the assistant.">
+<defs><style>
+ .flow{stroke-dasharray:4 5;animation:fl 1.4s linear infinite} @keyframes fl{to{stroke-dashoffset:-9}}
+ @media (prefers-reduced-motion: reduce){.flow{animation:none}}
+</style></defs>
+<rect width="888" height="412" rx="18" fill="#05060d"/>
+<rect x="0.5" y="0.5" width="887" height="411" rx="18" fill="none" stroke="#3E48DA" stroke-opacity="0.35"/>
+<g font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+ <text x="24" y="40" fill="#9B95AD" font-size="14" font-weight="700" letter-spacing="2">HOW FIXIN WEB FITS TOGETHER</text>
+ <rect x="610.0" y="62" width="264.0" height="310" rx="16" fill="#FFFFFF" fill-opacity="0.035" stroke="#3E48DA" stroke-opacity="0.35"/>
+ <text x="620.0" y="84" fill="#9B95AD" font-size="12" font-weight="700" letter-spacing="1.8">DATA AND SERVICES</text>
+ <rect x="312.0" y="62" width="264.0" height="310" rx="16" fill="#FFFFFF" fill-opacity="0.035" stroke="#3E48DA" stroke-opacity="0.35"/>
+ <text x="322.0" y="84" fill="#9B95AD" font-size="12" font-weight="700" letter-spacing="1.8">FIXIN'S SERVER</text>
+ <rect x="14.0" y="62" width="264.0" height="310" rx="16" fill="#FFFFFF" fill-opacity="0.035" stroke="#3E48DA" stroke-opacity="0.35"/>
+ <text x="24.0" y="84" fill="#9B95AD" font-size="12" font-weight="700" letter-spacing="1.8">CLIENTS</text>
+ <rect x="24.0" y="98.0" width="244.0" height="72" rx="12" fill="#F4F5FB"/>
+ <text x="38.0" y="122.0" fill="#1C298D" font-size="15" font-weight="700">fixin Web</text>
+ <text x="38.0" y="142.0" fill="#4A4F6A" font-size="12.5">React app in the browser; runs</text>
+ <text x="38.0" y="158.0" fill="#4A4F6A" font-size="12.5">no diagnosis itself</text>
+ <rect x="24.0" y="192.0" width="244.0" height="72" rx="12" fill="#F4F5FB"/>
+ <text x="38.0" y="216.0" fill="#1C298D" font-size="15" font-weight="700">Assistant tools</text>
+ <text x="38.0" y="236.0" fill="#4A4F6A" font-size="12.5">run in the page, with Undo and</text>
+ <text x="38.0" y="252.0" fill="#4A4F6A" font-size="12.5">ask-before-delete</text>
+ <rect x="24.0" y="286.0" width="244.0" height="72" rx="12" fill="#F4F5FB"/>
+ <text x="38.0" y="310.0" fill="#1C298D" font-size="15" font-weight="700">fixin apps</text>
+ <text x="38.0" y="330.0" fill="#4A4F6A" font-size="12.5">iPhone, Android and Windows;</text>
+ <text x="38.0" y="346.0" fill="#4A4F6A" font-size="12.5">diagnose on the device</text>
+ <rect x="322.0" y="98.0" width="244.0" height="72" rx="12" fill="#3E48DA"/>
+ <text x="336.0" y="122.0" fill="#FFFFFF" font-size="15" font-weight="700">fixin API</text>
+ <text x="336.0" y="142.0" fill="#DCE0FF" font-size="12.5">Express and TypeScript, shared</text>
+ <text x="336.0" y="158.0" fill="#DCE0FF" font-size="12.5">by every fixin app</text>
+ <rect x="322.0" y="192.0" width="244.0" height="72" rx="12" fill="#F4F5FB"/>
+ <text x="336.0" y="216.0" fill="#1C298D" font-size="15" font-weight="700">Photo diagnosis</text>
+ <text x="336.0" y="236.0" fill="#4A4F6A" font-size="12.5">a Python worker running the</text>
+ <text x="336.0" y="252.0" fill="#4A4F6A" font-size="12.5">apps' engines</text>
+ <rect x="322.0" y="286.0" width="244.0" height="72" rx="12" fill="#F4F5FB"/>
+ <text x="336.0" y="310.0" fill="#1C298D" font-size="15" font-weight="700">Repair guides</text>
+ <text x="336.0" y="330.0" fill="#4A4F6A" font-size="12.5">three reading levels, Beginner</text>
+ <text x="336.0" y="346.0" fill="#4A4F6A" font-size="12.5">to Pro / Tech</text>
+ <rect x="620.0" y="98.0" width="244.0" height="72" rx="12" fill="#F4F5FB"/>
+ <text x="634.0" y="122.0" fill="#1C298D" font-size="15" font-weight="700">PostgreSQL</text>
+ <text x="634.0" y="142.0" fill="#4A4F6A" font-size="12.5">accounts, projects, worksheets,</text>
+ <text x="634.0" y="158.0" fill="#4A4F6A" font-size="12.5">vehicles, chats</text>
+ <rect x="620.0" y="192.0" width="244.0" height="72" rx="12" fill="#F4F5FB"/>
+ <text x="634.0" y="216.0" fill="#1C298D" font-size="15" font-weight="700">File storage</text>
+ <text x="634.0" y="236.0" fill="#4A4F6A" font-size="12.5">phone backups, OBD-II</text>
+ <text x="634.0" y="252.0" fill="#4A4F6A" font-size="12.5">recordings, manuals</text>
+ <rect x="620.0" y="286.0" width="244.0" height="72" rx="12" fill="#F4F5FB"/>
+ <text x="634.0" y="310.0" fill="#1C298D" font-size="15" font-weight="700">Assistant model</text>
+ <text x="634.0" y="330.0" fill="#4A4F6A" font-size="12.5">a hosted language model, called</text>
+ <text x="634.0" y="346.0" fill="#4A4F6A" font-size="12.5">only by the API</text>
+ <path class="flow" d="M270.0 134.0H318.0" fill="none" stroke="#8B95F2" stroke-width="2" stroke-linecap="round"/><path d="M313.0 129.0l5 5-5 5" fill="none" stroke="#8B95F2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path class="flow" d="M270.0 228.0H294.0V134.0H318.0" fill="none" stroke="#8B95F2" stroke-width="2" stroke-linecap="round"/><path d="M313.0 129.0l5 5-5 5" fill="none" stroke="#8B95F2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path class="flow" d="M270.0 322.0H306.0V134.0H318.0" fill="none" stroke="#8B95F2" stroke-width="2" stroke-linecap="round"/><path d="M313.0 129.0l5 5-5 5" fill="none" stroke="#8B95F2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path class="flow" d="M444.0 172.0V188.0" fill="none" stroke="#8B95F2" stroke-width="2" stroke-linecap="round"/><path d="M439.0 183.0l5 5 5-5" fill="none" stroke="#8B95F2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path class="flow" d="M444.0 266.0V282.0" fill="none" stroke="#8B95F2" stroke-width="2" stroke-linecap="round"/><path d="M439.0 277.0l5 5 5-5" fill="none" stroke="#8B95F2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path class="flow" d="M568.0 134.0H616.0" fill="none" stroke="#8B95F2" stroke-width="2" stroke-linecap="round"/><path d="M611.0 129.0l5 5-5 5" fill="none" stroke="#8B95F2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path class="flow" d="M568.0 134.0H592.0V228.0H616.0" fill="none" stroke="#8B95F2" stroke-width="2" stroke-linecap="round"/><path d="M611.0 223.0l5 5-5 5" fill="none" stroke="#8B95F2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path class="flow" d="M568.0 134.0H604.0V322.0H616.0" fill="none" stroke="#8B95F2" stroke-width="2" stroke-linecap="round"/><path d="M611.0 317.0l5 5-5 5" fill="none" stroke="#8B95F2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+ <text x="24" y="394" fill="#6E6987" font-size="12">The phone apps and fixin Core diagnose on the device. On the web, the photo goes to fixin's server.</text>
+</g>
+</svg>

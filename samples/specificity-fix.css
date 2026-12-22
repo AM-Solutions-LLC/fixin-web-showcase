@@ -1,0 +1,29 @@
+/* Excerpt from fixin Web's private source, shown for illustration. Trimmed in places.
+   © 2026 AM Solutions, LLC. All rights reserved; see LICENSE in the repository root. */
+
+  /* ── Don't clobber an explicit position ────────────────────────────────
+     The rule above needs a containing block for its ::after overlay, so it
+     sets `position: relative`. Its selector is (0,2,0); Tailwind's `.absolute`
+     is (0,1,0) — so `class="hover-elevate absolute right-3 top-3"` silently
+     came out `relative`, and `right-3` stopped meaning "12px from the right
+     edge" and started meaning "shift 12px left of wherever you already are".
+     The drawer's close button landed at left:-12, half off-screen; the scan
+     screen's remove-photo button did the same.
+
+     These restore the author's intent at equal specificity and later source
+     order. All four still get their overlay, because ::after is positioned
+     against them either way. */
+  .hover-elevate.absolute,
+  .hover-elevate-2.absolute,
+  .active-elevate.absolute,
+  .active-elevate-2.absolute { position: absolute; }
+
+  .hover-elevate.fixed,
+  .hover-elevate-2.fixed,
+  .active-elevate.fixed,
+  .active-elevate-2.fixed { position: fixed; }
+
+  .hover-elevate.sticky,
+  .hover-elevate-2.sticky,
+  .active-elevate.sticky,
+  .active-elevate-2.sticky { position: sticky; }
